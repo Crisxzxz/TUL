@@ -1,0 +1,815 @@
+THE ULTIMATE LIST
+Noncommercial fan reference. Geometry Dash is a trademark of RobTop Games AB.
+This project is independent from RobTop and the ranking services below.
+
+Data consulted on 2026-12-24
+https://gdladder.com/ and https://registry.scalar.com/@gddemonladder/apis/gddl-api
+https://gddp.pro/list
+https://aredl.net/list
+https://pointercrate.com/demonlist/
+Video credits, links to source pages and thumbnail credits are available in each level panel.
+
+Artwork
+The WebP previews are a local cache of approved reference images from the
+public Level Thumbnails API. Files are identified by level ID. The existing
+Amethyst cover is by lStatera. All thumbnail credits follow below.
+https://levelthumbs.prevter.me/terms
+Authors retain their rights. Do not sell these images, relicense them, or
+use the service commercially without the applicable permission.
+
+Geometry Dash artwork © RobTop Games AB
+Existing logo and cube from the RobTop website
+https://www.robtopgames.com/Images/GJ_logo_001.png
+https://www.robtopgames.com/Images/icon_200b.png
+Star and Demon difficulty faces via GDBrowser by GD Colon
+https://gdbrowser.com/assets/star.png
+https://gdbrowser.com/assets/difficulties/demon-easy.png
+https://gdbrowser.com/assets/difficulties/demon-medium.png
+https://gdbrowser.com/assets/difficulties/demon-hard.png
+https://gdbrowser.com/assets/difficulties/demon-insane.png
+https://gdbrowser.com/assets/difficulties/demon-extreme.png
+These graphics identify the game and its difficulties in this fan project.
+Their rights belong to the respective owners.
+
+Game-icons.net icons
+Licensed under Creative Commons Attribution 3.0. Size and color set by CSS.
+https://creativecommons.org/licenses/by/3.0/
+Authors and works
+https://game-icons.net/1x1/delapouite/wave-surfer.html
+https://game-icons.net/1x1/lorc/crown-coin.html
+https://game-icons.net/1x1/lorc/crowned-skull.html
+https://game-icons.net/1x1/lorc/laurel-crown.html
+
+Level Thumbnails credits
+
+https://levelthumbs.prevter.me/thumbnail/13519/small  The Nightmare  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/5904109/small  Platinum Adventure  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/56210242/small  Shiver  —  krystomaxw
+https://levelthumbs.prevter.me/thumbnail/65765662/small  iS  —  Aardvark04
+https://levelthumbs.prevter.me/thumbnail/63087691/small  STARPUNK  —  Aardvark04
+https://levelthumbs.prevter.me/thumbnail/136166417/small  The Crossing  —  sunnydisk
+https://levelthumbs.prevter.me/thumbnail/3543219/small  Speed Racer  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/89886591/small  iSpyWithMyLittleEye  —  ghostpepperalta
+https://levelthumbs.prevter.me/thumbnail/80433444/small  MAYMORY  —  cousnake
+https://levelthumbs.prevter.me/thumbnail/11588490/small  Ultra Paracosm  —  ghaztt
+https://levelthumbs.prevter.me/thumbnail/77132030/small  Ratio Circles  —  bermertmwsscbs
+https://levelthumbs.prevter.me/thumbnail/95436164/small  GLORIOUS FORTRESS  —  unknown
+https://levelthumbs.prevter.me/thumbnail/68337412/small  Cobalt Ruins  —  Aardvark04
+https://levelthumbs.prevter.me/thumbnail/38514054/small  Buried Angel  —  soldgabriel09
+https://levelthumbs.prevter.me/thumbnail/90475473/small  Change of Scene  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/17235008/small  X  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/7116121/small  Problematic  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/96118566/small  TURNING POINT  —  ratueratawaza
+https://levelthumbs.prevter.me/thumbnail/65227464/small  Dream flower  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/8660411/small  Death Moon  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/2997354/small  DeCode  —  GabriV4
+https://levelthumbs.prevter.me/thumbnail/82622155/small  HEAT  —  foolzy
+https://levelthumbs.prevter.me/thumbnail/106696944/small  NODE  —  ModernMP3
+https://levelthumbs.prevter.me/thumbnail/72810041/small  ZXCircleS  —  duskIIdawn
+https://levelthumbs.prevter.me/thumbnail/110535166/small  Electric Algal Bloom  —  immaxx1
+https://levelthumbs.prevter.me/thumbnail/110732600/small  Metamorphosis  —  ratueratawaza
+https://levelthumbs.prevter.me/thumbnail/90807452/small  OBSERVER  —  surveyor23
+https://levelthumbs.prevter.me/thumbnail/34085027/small  B  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/10972106/small  Solar Circles  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/7016598/small  Speed of Light II  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/78901064/small  Carpe Lucem  —  Aardvark04
+https://levelthumbs.prevter.me/thumbnail/86665617/small  Cant Let vulc  —  GabriV4
+https://levelthumbs.prevter.me/thumbnail/118509879/small  Skeletal Shenanigans  —  mrhappybob
+https://levelthumbs.prevter.me/thumbnail/5433594/small  System Split  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/14975695/small  Reanimation  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/27786218/small  Mechanical Showdown  —  unknown
+https://levelthumbs.prevter.me/thumbnail/18834999/small  VeritY  —  ghostpepperalta
+https://levelthumbs.prevter.me/thumbnail/58002670/small  Sakupen Egg  —  BogusFromPoland
+https://levelthumbs.prevter.me/thumbnail/83444471/small  WELL RESTED  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/60887211/small  Ultra violence  —  mrhappybob
+https://levelthumbs.prevter.me/thumbnail/76337521/small  Circus Dash  —  shmio_2162
+https://levelthumbs.prevter.me/thumbnail/33618850/small  Mystic Spell  —  rahj0
+https://levelthumbs.prevter.me/thumbnail/67113181/small  Scarlet Smog  —  Sharken
+https://levelthumbs.prevter.me/thumbnail/25706351/small  HeLL  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/17796070/small  Blacklight  —  tnt6967
+https://levelthumbs.prevter.me/thumbnail/116644756/small  Floral CatastrophE  —  ZauberNiko
+https://levelthumbs.prevter.me/thumbnail/125352432/small  Silk  —  ZauberNiko
+https://levelthumbs.prevter.me/thumbnail/105263180/small  Buoy Base  —  reffman
+https://levelthumbs.prevter.me/thumbnail/82307650/small  simulation swarm  —  fbitb
+https://levelthumbs.prevter.me/thumbnail/47611766/small  Biru  —  Flowrence
+https://levelthumbs.prevter.me/thumbnail/126258059/small  Yttria  —  Avixel
+https://levelthumbs.prevter.me/thumbnail/80289988/small  Data Stream  —  reffman
+https://levelthumbs.prevter.me/thumbnail/60869851/small  prompt  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/136107493/small  Rift  —  ZauberNiko
+https://levelthumbs.prevter.me/thumbnail/105448036/small  lochness  —  imsimonster
+https://levelthumbs.prevter.me/thumbnail/85143676/small  Mechanical RootS  —  dizguisable
+https://levelthumbs.prevter.me/thumbnail/63075323/small  white women  —  PCOnfamily18
+https://levelthumbs.prevter.me/thumbnail/6939821/small  Jawbreaker  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/4284013/small  Nine Circles  —  3dv1t
+https://levelthumbs.prevter.me/thumbnail/4192768/small  Ditched Machine  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/124166764/small  Stellar Sands  —  ZauberNiko
+https://levelthumbs.prevter.me/thumbnail/9042808/small  Grind District  —  philbon.
+https://levelthumbs.prevter.me/thumbnail/60084691/small  in rainbows  —  bermertmwsscbs
+https://levelthumbs.prevter.me/thumbnail/59315849/small  Double Dash  —  Flowrence
+https://levelthumbs.prevter.me/thumbnail/64618054/small  Sedulous  —  ratueratawaza
+https://levelthumbs.prevter.me/thumbnail/65412304/small  Twisted Fantasy  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/55429960/small  Aleph 0  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/94610603/small  Charcoal  —  relicsong
+https://levelthumbs.prevter.me/thumbnail/40945673/small  CraZy  —  Stormnacho
+https://levelthumbs.prevter.me/thumbnail/11607707/small  Dance Massacre  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/44062068/small  Future Funk  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/62028241/small  Eternelle Vehemence  —  Sharken
+https://levelthumbs.prevter.me/thumbnail/56946102/small  The Eschaton  —  RealEnderDust
+https://levelthumbs.prevter.me/thumbnail/18156693/small  Chrono Sanctuary  —  rmed24
+https://levelthumbs.prevter.me/thumbnail/1299298/small  Deadly ClubStep  —  RealEnderDust
+https://levelthumbs.prevter.me/thumbnail/94610370/small  Ring Trick  —  CosmicPlayerGD
+https://levelthumbs.prevter.me/thumbnail/82210980/small  overnight  —  bermertmwsscbs
+https://levelthumbs.prevter.me/thumbnail/113631362/small  Radiant Expanse  —  cocktail1249
+https://levelthumbs.prevter.me/thumbnail/76140704/small  Cyber Dream  —  electro325
+https://levelthumbs.prevter.me/thumbnail/15855959/small  Psychosis  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/67018065/small  TENDO  —  Sharken
+https://levelthumbs.prevter.me/thumbnail/47620786/small  CraZy II  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/92704715/small  Overload  —  _karote
+https://levelthumbs.prevter.me/thumbnail/95477471/small  Frostbite  —  capybara7493
+https://levelthumbs.prevter.me/thumbnail/56568010/small  Magma Bound  —  skepper23
+https://levelthumbs.prevter.me/thumbnail/4957691/small  Windy Landscape  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/7054561/small  Poltergeist  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/27721246/small  Blast Furnace  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/65496280/small  Interstellar Infant  —  Sharken
+https://levelthumbs.prevter.me/thumbnail/68372319/small  CHROMA  —  CosmicPlayerGD
+https://levelthumbs.prevter.me/thumbnail/124396116/small  Schming Summit  —  SupaCLUCK
+https://levelthumbs.prevter.me/thumbnail/75078198/small  Heritage  —  bermertmwsscbs
+https://levelthumbs.prevter.me/thumbnail/15122517/small  Lit Fuse  —  unknown
+https://levelthumbs.prevter.me/thumbnail/9145341/small  8o  —  lgsus6
+https://levelthumbs.prevter.me/thumbnail/65269826/small  Arcane  —  unknown
+https://levelthumbs.prevter.me/thumbnail/13437081/small  Firewall  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/15395840/small  Night Terrors  —  GonkerGD
+https://levelthumbs.prevter.me/thumbnail/5155022/small  Acropolis  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/67069282/small  Swirling Fire  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/78245383/small  Noirv  —  oatmealine
+https://levelthumbs.prevter.me/thumbnail/75806677/small  Gumshot  —  ghostpepperalta
+https://levelthumbs.prevter.me/thumbnail/33405303/small  The Secret Box  —  Aardvark04
+https://levelthumbs.prevter.me/thumbnail/2241592/small  Necropolis  —  TwisterDude161
+https://levelthumbs.prevter.me/thumbnail/8491232/small  UltraSonic  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/61137742/small  Leyak  —  Sharken
+https://levelthumbs.prevter.me/thumbnail/61529436/small  arcane ascent  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/40299716/small  Spectral Tentation  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/68718751/small  Optic daydream  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/61366260/small  Beetle  —  Shocksidian
+https://levelthumbs.prevter.me/thumbnail/9700312/small  Crimson Clutter  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/73725400/small  CraZy III  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/134945677/small  Anguish  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/68051532/small  Knot  —  meelon_
+https://levelthumbs.prevter.me/thumbnail/62809982/small  Thanatophobia  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/63915746/small  The End  —  hypno74
+https://levelthumbs.prevter.me/thumbnail/61079355/small  Acu  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/76196489/small  troll level  —  OnionPasta
+https://levelthumbs.prevter.me/thumbnail/93549959/small  Mystic Bounds  —  Pancak3GMD
+https://levelthumbs.prevter.me/thumbnail/85933508/small  Lost Love  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/3979721/small  Cataclysm  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/102352215/small  Ion  —  hypno74
+https://levelthumbs.prevter.me/thumbnail/112412828/small  Clarity  —  SupaCLUCK
+https://levelthumbs.prevter.me/thumbnail/88172786/small  Robi  —  bytelaw
+https://levelthumbs.prevter.me/thumbnail/30219145/small  HyperSonic  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/20761188/small  Allegiance  —  sdslayer
+https://levelthumbs.prevter.me/thumbnail/83801688/small  Miscellaneous Memory  —  BillsLevels
+https://levelthumbs.prevter.me/thumbnail/119137644/small  Stasis  —  JollySpider
+https://levelthumbs.prevter.me/thumbnail/65561437/small  Napalm  —  thekevinner
+https://levelthumbs.prevter.me/thumbnail/63433024/small  reverence  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/18697406/small  Retention  —  dmbli
+https://levelthumbs.prevter.me/thumbnail/36449129/small  NecropoliX  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/108672705/small  Destinies  —  Pancak3GMD
+https://levelthumbs.prevter.me/thumbnail/65633532/small  Daydream  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/82148336/small  BROWNOIX  —  OnionPasta
+https://levelthumbs.prevter.me/thumbnail/84829178/small  Manic Machine  —  unknown
+https://levelthumbs.prevter.me/thumbnail/84766628/small  Cat Planet  —  _trollfacegaming
+https://levelthumbs.prevter.me/thumbnail/62551239/small  Sigma Interface  —  BlitzzNoob
+https://levelthumbs.prevter.me/thumbnail/54588072/small  INNARDS  —  ksol
+https://levelthumbs.prevter.me/thumbnail/93752979/small  cytokinesis  —  TheKevinner
+https://levelthumbs.prevter.me/thumbnail/56460850/small  Triple Six  —  hypno74
+https://levelthumbs.prevter.me/thumbnail/59899374/small  Prismatic Haze  —  _trollfacegaming
+https://levelthumbs.prevter.me/thumbnail/10565740/small  Bloodbath  —  G0ldcraft
+https://levelthumbs.prevter.me/thumbnail/68848817/small  moment  —  TheFluxChampion
+https://levelthumbs.prevter.me/thumbnail/64148732/small  Carcano  —  drumstickguy
+https://levelthumbs.prevter.me/thumbnail/114763530/small  SANTA FE  —  foolzy
+https://levelthumbs.prevter.me/thumbnail/35448603/small  Blade of Justice  —  OnionPasta
+https://levelthumbs.prevter.me/thumbnail/125387083/small  Summer Sky  —  Luvery
+https://levelthumbs.prevter.me/thumbnail/26133601/small  Athanatos  —  ghostpepperalta
+https://levelthumbs.prevter.me/thumbnail/58507437/small  SPEEDRUN  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/125486820/small  Carmine Cascade  —  drumstickguy
+https://levelthumbs.prevter.me/thumbnail/108362538/small  Io  —  dolbanutyi228
+https://levelthumbs.prevter.me/thumbnail/127868119/small  Bordon Factory  —  RichConnerGMN
+https://levelthumbs.prevter.me/thumbnail/34057654/small  Black Blizzard  —  unknown
+https://levelthumbs.prevter.me/thumbnail/85393418/small  Edelweiss  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/27122654/small  Artificial Ascent  —  TwisterDude161
+https://levelthumbs.prevter.me/thumbnail/38754426/small  Killbot  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/37456092/small  Digital Descent  —  RealEnderDust
+https://levelthumbs.prevter.me/thumbnail/84960998/small  ConFusion  —  pancak3_tm
+https://levelthumbs.prevter.me/thumbnail/62817170/small  Lucid Chaos  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/83107375/small  Nightshade  —  sdslayer
+https://levelthumbs.prevter.me/thumbnail/69871779/small  Friday Vortex  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/59331091/small  Infinite Iniquity  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/97183213/small  ADOMANIA  —  drumstickguy
+https://levelthumbs.prevter.me/thumbnail/64658786/small  Wasureta  —  KonataIsBest
+https://levelthumbs.prevter.me/thumbnail/111751101/small  Ghoul  —  duskIIdawn
+https://levelthumbs.prevter.me/thumbnail/59209010/small  Spectrum Cyclone  —  SupaCLUCK
+https://levelthumbs.prevter.me/thumbnail/123730441/small  Apotheosis  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/110791899/small  X84  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/42584142/small  Bloodlust  —  trendysn0w
+https://levelthumbs.prevter.me/thumbnail/57828784/small  The Rupture  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/90891227/small  Coral Cave  —  DioneTv
+https://levelthumbs.prevter.me/thumbnail/88868682/small  SAND SAILOR  —  Sharken
+https://levelthumbs.prevter.me/thumbnail/78745224/small  Ringy Paracosm  —  DynamiteDoritos
+https://levelthumbs.prevter.me/thumbnail/115313314/small  Galeforce  —  onilink7174
+https://levelthumbs.prevter.me/thumbnail/52374843/small  Zodiac  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/58673581/small  Kenos  —  lStatera
+https://levelthumbs.prevter.me/thumbnail/79771070/small  Aerial Gleam  —  ghostpepperalta
+https://levelthumbs.prevter.me/thumbnail/76543324/small  Verdant Landscape  —  kubus3883
+https://levelthumbs.prevter.me/thumbnail/60978746/small  The Golden  —  Voiddle
+https://levelthumbs.prevter.me/thumbnail/59075347/small  Tartarus  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/110500920/small  The Yangire  —  StateraFurs
+https://levelthumbs.prevter.me/thumbnail/86084399/small  LIMBO  —  BillsLevels
+https://levelthumbs.prevter.me/thumbnail/114990369/small  Gaggatrondra  —  OnionPasta
+https://levelthumbs.prevter.me/thumbnail/81139702/small  The Hallucination  —  jonahflermy82
+https://levelthumbs.prevter.me/thumbnail/131599104/small  Voltage  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/75206202/small  Firework  —  ghostpepperalta
+https://levelthumbs.prevter.me/thumbnail/76962930/small  Sakupen Circles  —  lStatera
+https://levelthumbs.prevter.me/thumbnail/27690100/small  Slaughterhouse  —  Voiddle
+https://levelthumbs.prevter.me/thumbnail/86018142/small  Kyouki  —  valentlne
+https://levelthumbs.prevter.me/thumbnail/73667628/small  Acheron  —  RealEnderDust
+https://levelthumbs.prevter.me/thumbnail/89496627/small  Avernus  —  SupaCLUCK
+https://levelthumbs.prevter.me/thumbnail/4125776/small  Silent clubstep  —  Creatorless
+https://levelthumbs.prevter.me/thumbnail/116174063/small  Every End  —  mrhappybob
+https://levelthumbs.prevter.me/thumbnail/110816181/small  BOOBAWAMBA  —  thetopofspace
+https://levelthumbs.prevter.me/thumbnail/86407629/small  Tidal Wave  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/119550490/small  Amethyst  —  lStatera
+https://levelthumbs.prevter.me/thumbnail/119544028/small  Thinking Space II  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/127323087/small  Society  —  lStatera
+https://levelthumbs.prevter.me/thumbnail/148598469/small  Artemis 13  —  VivisectionGD
+https://levelthumbs.prevter.me/thumbnail/149992717/small  GRIEF  —  GabriV4
+
+
+lucide-react
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+react-icons
+
+Copyright 2018 kamijin_fanta <kamijin@live.jp>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+Icons are taken from the other projects
+so please check each project licences accordingly.
+
+Circum Icons - https://circumicons.com/
+License: MPL-2.0 license https://github.com/Klarr-Agency/Circum-Icons/blob/main/LICENSE
+
+Font Awesome 5 - https://fontawesome.com/
+License: CC BY 4.0 License https://creativecommons.org/licenses/by/4.0/
+
+Font Awesome 6 - https://fontawesome.com/
+License: CC BY 4.0 License https://creativecommons.org/licenses/by/4.0/
+
+Ionicons 4 - https://ionicons.com/
+License: MIT https://github.com/ionic-team/ionicons/blob/master/LICENSE
+
+Ionicons 5 - https://ionicons.com/
+License: MIT https://github.com/ionic-team/ionicons/blob/master/LICENSE
+
+Material Design icons - http://google.github.io/material-design-icons/
+License: Apache License Version 2.0 https://github.com/google/material-design-icons/blob/master/LICENSE
+
+Typicons - http://s-ings.com/typicons/
+License: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Github Octicons icons - https://octicons.github.com/
+License: MIT https://github.com/primer/octicons/blob/master/LICENSE
+
+Feather - https://feathericons.com/
+License: MIT https://github.com/feathericons/feather/blob/master/LICENSE
+
+Lucide - https://lucide.dev/
+License: ISC https://github.com/lucide-icons/lucide/blob/main/LICENSE
+
+Game Icons - https://game-icons.net/
+License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Weather Icons - https://erikflowers.github.io/weather-icons/
+License: SIL OFL 1.1 http://scripts.sil.org/OFL
+
+Devicons - https://vorillaz.github.io/devicons/
+License: MIT https://opensource.org/licenses/MIT
+
+Ant Design Icons - https://github.com/ant-design/ant-design-icons
+License: MIT https://opensource.org/licenses/MIT
+
+Bootstrap Icons - https://github.com/twbs/icons
+License: MIT https://opensource.org/licenses/MIT
+
+Remix Icon - https://github.com/Remix-Design/RemixIcon
+License: Apache License Version 2.0 http://www.apache.org/licenses/
+
+Flat Color Icons - https://github.com/icons8/flat-color-icons
+License: MIT https://opensource.org/licenses/MIT
+
+Grommet-Icons - https://github.com/grommet/grommet-icons
+License: Apache License Version 2.0 http://www.apache.org/licenses/
+
+Heroicons - https://github.com/tailwindlabs/heroicons
+License: MIT https://opensource.org/licenses/MIT
+
+Heroicons 2 - https://github.com/tailwindlabs/heroicons
+License: MIT https://opensource.org/licenses/MIT
+
+Simple Icons - https://simpleicons.org/
+License: CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+
+Simple Line Icons - https://thesabbir.github.io/simple-line-icons/
+License: MIT https://opensource.org/licenses/MIT
+
+IcoMoon Free - https://github.com/Keyamoon/IcoMoon-Free
+License: CC BY 4.0 License https://github.com/Keyamoon/IcoMoon-Free/blob/master/License.txt
+
+BoxIcons - https://github.com/atisawd/boxicons
+License: MIT https://github.com/atisawd/boxicons/blob/master/LICENSE
+
+css.gg - https://github.com/astrit/css.gg
+License: MIT https://opensource.org/licenses/MIT
+
+VS Code Icons - https://github.com/microsoft/vscode-codicons
+License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Tabler Icons - https://github.com/tabler/tabler-icons
+License: MIT https://opensource.org/licenses/MIT
+
+Themify Icons - https://github.com/lykmapipo/themify-icons
+License: MIT https://github.com/thecreation/standard-icons/blob/master/modules/themify-icons/LICENSE
+
+Radix Icons - https://icons.radix-ui.com
+License: MIT https://github.com/radix-ui/icons/blob/master/LICENSE
+
+Phosphor Icons - https://github.com/phosphor-icons/core
+License: MIT https://github.com/phosphor-icons/core/blob/main/LICENSE
+
+Icons8 Line Awesome - https://icons8.com/line-awesome
+License: MIT https://github.com/icons8/line-awesome/blob/master/LICENSE.md
+
+
+react
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+react-dom
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+scheduler
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+@tanstack/virtual-core
+
+MIT License
+
+Copyright (c) 2021-present Tanner Linsley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+@tanstack/react-virtual
+
+MIT License
+
+Copyright (c) 2021-present Tanner Linsley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+@fontsource/exo-2
+
+Copyright 2013 The Exo 2 Project Authors (https://github.com/googlefonts/Exo-2.0) Exo2-Italic[wght].ttf: Copyright 2013 The Exo 2 Project Authors (https://github.com/googlefonts/Exo-2.0)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource-variable/inter
+
+Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource-variable/space-grotesk
+
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

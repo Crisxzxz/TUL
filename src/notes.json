@@ -1,0 +1,802 @@
+{
+ "13519": [
+  "Short ship corrections and the first ball gravity changes",
+  "Correcciones cortas de nave y primeros cambios de gravedad en bola"
+ ],
+ "5904109": [
+  "Remembering which portals to take without losing flight height",
+  "Recordar qué portales tomar sin perder altura con la nave"
+ ],
+ "56210242": [
+  "Reading the ball route through the faster changes of direction",
+  "Leer la ruta de bola en los cambios rápidos de dirección"
+ ],
+ "65765662": [
+  "Switching between wave diagonals and level ship flight",
+  "Pasar de diagonales de wave a vuelo horizontal"
+ ],
+ "63087691": [
+  "Keeping the same input rhythm late in a long run",
+  "Mantener el ritmo de pulsación al final de un recorrido largo"
+ ],
+ "136166417": [
+  "Remembering the unusual cues across four minutes of play",
+  "Recordar las señales poco comunes durante cuatro minutos"
+ ],
+ "3543219": [
+  "Recalibrating ship taps after each speed change",
+  "Ajustar los toques de nave después de cada cambio de velocidad"
+ ],
+ "89886591": [
+  "Tracking spider landings through the eye effects",
+  "Seguir los aterrizajes de araña entre los efectos del ojo"
+ ],
+ "80433444": [
+  "Separating the real route from visual decoys",
+  "Distinguir la ruta correcta de los señuelos visuales"
+ ],
+ "11588490": [
+  "Holding steady wave angles through the pulsing patterns",
+  "Mantener ángulos estables de wave entre los destellos"
+ ],
+ "77132030": [
+  "Finding a repeatable entry line for the narrower wave gaps",
+  "Repetir la entrada a los huecos estrechos de wave"
+ ],
+ "95436164": [
+  "Landing on the correct beat as platforms change",
+  "Aterrizar a tiempo al cambiar de plataforma"
+ ],
+ "68337412": [
+  "Linking changes of mode without extra taps",
+  "Enlazar cambios de modo sin toques sobrantes"
+ ],
+ "38514054": [
+  "Reading the next input before the mode switches",
+  "Anticipar la pulsación antes del cambio de modo"
+ ],
+ "90475473": [
+  "Following the playable lane as the scenery shifts",
+  "Seguir la zona jugable mientras cambia el escenario"
+ ],
+ "17235008": [
+  "Carrying the correct height between different modes",
+  "Conservar la altura correcta al cambiar de modo"
+ ],
+ "7116121": [
+  "Entering the wave cleanly after the cube patterns",
+  "Entrar bien al wave después de los patrones de cubo"
+ ],
+ "96118566": [
+  "Controlling the length of robot jumps under pressure",
+  "Controlar la duración de los saltos de robot bajo presión"
+ ],
+ "65227464": [
+  "Matching releases to the rhythm through long flowing sequences",
+  "Sincronizar las sueltas con secuencias largas y fluidas"
+ ],
+ "8660411": [
+  "Remembering late transitions after the extended opening",
+  "Recordar las transiciones finales tras la larga introducción"
+ ],
+ "2997354": [
+  "Counting UFO taps and keeping the fast wave centered",
+  "Contar toques de OVNI y centrar el wave rápido"
+ ],
+ "82622155": [
+  "Spacing rapid bursts without carrying an extra click",
+  "Espaciar ráfagas rápidas sin añadir un clic"
+ ],
+ "106696944": [
+  "Memorizing visual cues for the tight inputs",
+  "Memorizar referencias visuales para las pulsaciones precisas"
+ ],
+ "72810041": [
+  "Recovering the line between fast wave bursts",
+  "Recuperar la trayectoria entre ráfagas rápidas de wave"
+ ],
+ "110535166": [
+  "Learning the unusual movement before linking it at full speed",
+  "Aprender el movimiento peculiar antes de enlazarlo a velocidad normal"
+ ],
+ "110732600": [
+  "Keeping track of the faster passages through visual changes",
+  "Seguir los tramos rápidos entre cambios visuales"
+ ],
+ "90807452": [
+  "Waiting for the right beat in slower sections",
+  "Esperar el momento justo en las secciones lentas"
+ ],
+ "34085027": [
+  "Controlling the fast ball and spider passages around the bee",
+  "Controlar la bola rápida y la araña alrededor de la abeja"
+ ],
+ "10972106": [
+  "Memorizing the wave turns hidden by pulses",
+  "Recordar los giros de wave ocultos por los destellos"
+ ],
+ "7016598": [
+  "Keeping both icons aligned at the dual exits",
+  "Alinear ambos iconos a la salida de los duales"
+ ],
+ "78901064": [
+  "Finding a shared beat for both sides of the dual",
+  "Encontrar un ritmo común para ambos lados del dual"
+ ],
+ "86665617": [
+  "Joining rapid inputs to controlled wave turns",
+  "Unir pulsaciones rápidas con giros de wave controlados"
+ ],
+ "118509879": [
+  "Choosing precise spider landing points through the boss effects",
+  "Elegir aterrizajes precisos de araña entre efectos del jefe"
+ ],
+ "5433594": [
+  "Remembering the route while holding the ship steady",
+  "Recordar la ruta sin desestabilizar la nave"
+ ],
+ "14975695": [
+  "Keeping late inputs even after a long continuous run",
+  "Mantener pulsaciones regulares al final de una partida larga"
+ ],
+ "27786218": [
+  "Reading moving obstacles around dual and UFO changes",
+  "Leer obstáculos móviles en cambios de dual y OVNI"
+ ],
+ "18834999": [
+  "Leaving the dual ready for the late ship control test",
+  "Salir del dual preparado para el vuelo final"
+ ],
+ "58002670": [
+  "Switching from deliberate ship taps to angular wave bursts",
+  "Pasar de toques de nave medidos a ráfagas de wave"
+ ],
+ "83444471": [
+  "Maintaining cube timing in a marathon run",
+  "Mantener el ritmo de cubo durante un recorrido maratoniano"
+ ],
+ "60887211": [
+  "Recognizing the boss attacks before the dense click sequences",
+  "Anticipar los ataques del jefe antes de las secuencias rápidas"
+ ],
+ "76337521": [
+  "Bridging the flowing sections and the dual",
+  "Enlazar las secciones fluidas con el dual"
+ ],
+ "33618850": [
+  "Alternating narrow wave passages and steady flying",
+  "Alternar pasos estrechos de wave y vuelo estable"
+ ],
+ "67113181": [
+  "Remembering the order of rapid transitions",
+  "Recordar el orden de las transiciones rápidas"
+ ],
+ "25706351": [
+  "Surviving the opening wave and stabilizing the ship",
+  "Superar el wave inicial y estabilizar la nave"
+ ],
+ "17796070": [
+  "Identifying the short wave turns that interrupt longer holds",
+  "Identificar los giros de wave que interrumpen pulsaciones largas"
+ ],
+ "116644756": [
+  "Finding visual anchors as the pace increases",
+  "Encontrar referencias visuales cuando aumenta la velocidad"
+ ],
+ "125352432": [
+  "Synchronizing the dual at speed",
+  "Sincronizar el dual a gran velocidad"
+ ],
+ "105263180": [
+  "Adjusting ship height around unfamiliar timing cues",
+  "Ajustar la altura de la nave ante referencias poco habituales"
+ ],
+ "82307650": [
+  "Separating early and late cube jumps",
+  "Distinguir los saltos de cubo anticipados de los tardíos"
+ ],
+ "47611766": [
+  "Staying patient during slower passages on a long attempt",
+  "Mantener la paciencia en las secciones lentas de un intento largo"
+ ],
+ "126258059": [
+  "Grouping rapid UFO taps into distinct patterns",
+  "Agrupar los toques rápidos de OVNI en patrones distintos"
+ ],
+ "80289988": [
+  "Recalling the input order through rapid changes",
+  "Recordar el orden de los clics durante cambios rápidos"
+ ],
+ "60869851": [
+  "Preserving flow across mixed modes",
+  "Conservar la fluidez al combinar modos"
+ ],
+ "136107493": [
+  "Recovering between concentrated bursts of fast inputs",
+  "Recuperar el control entre ráfagas de clics"
+ ],
+ "105448036": [
+  "Correcting ship height before the narrow entry",
+  "Corregir la altura de nave antes del paso estrecho"
+ ],
+ "85143676": [
+  "Recalling precise inputs despite moving machinery",
+  "Recordar pulsaciones precisas con mecanismos en movimiento"
+ ],
+ "63075323": [
+  "Reading fake paths and delaying critical jumps",
+  "Identificar caminos falsos y retrasar saltos clave"
+ ],
+ "6939821": [
+  "Following the changes of direction in the wave corridor",
+  "Seguir los cambios de dirección del túnel de wave"
+ ],
+ "4284013": [
+  "Controlling mini-wave reversals and the final cube",
+  "Controlar los cambios del miniwave y el cubo final"
+ ],
+ "4192768": [
+  "Remembering which icon leads the asymmetric dual",
+  "Recordar qué icono guía el dual asimétrico"
+ ],
+ "124166764": [
+  "Anticipating the swing arc after each gravity flip",
+  "Anticipar el arco del swing después de cada cambio de gravedad"
+ ],
+ "9042808": [
+  "Setting up both icons before the dual bottleneck",
+  "Colocar ambos iconos antes del tramo crítico del dual"
+ ],
+ "60084691": [
+  "Maintaining the click pattern through quick transitions",
+  "Mantener el patrón de clics en transiciones rápidas"
+ ],
+ "59315849": [
+  "Reading both lanes during extended dual play",
+  "Leer ambos carriles durante duales largos"
+ ],
+ "64618054": [
+  "Learning the path behind the moving decoration",
+  "Aprender el recorrido tras la decoración móvil"
+ ],
+ "65412304": [
+  "Keeping the two paths coordinated through transitions",
+  "Coordinar las dos rutas en las transiciones"
+ ],
+ "55429960": [
+  "Recognizing unconventional movement cues as the scene shifts",
+  "Reconocer señales de movimiento poco comunes al cambiar la escena"
+ ],
+ "94610603": [
+  "Memorizing landmarks in low-contrast sections",
+  "Memorizar referencias en zonas de bajo contraste"
+ ],
+ "40945673": [
+  "Preparing for abrupt timing changes during the boss",
+  "Preparar cambios bruscos de ritmo durante el jefe"
+ ],
+ "11607707": [
+  "Adapting to different hold lengths on UFO, ball and robot",
+  "Adaptar las pulsaciones en OVNI, bola y robot"
+ ],
+ "44062068": [
+  "Coordinating the asymmetric dual and rehearsing the final orbs",
+  "Coordinar el dual asimétrico y ensayar los orbes finales"
+ ],
+ "62028241": [
+  "Spacing UFO taps consistently deep into a long attempt",
+  "Espaciar los toques de OVNI en las fases avanzadas"
+ ],
+ "56946102": [
+  "Reading boss cues after long stretches of mixed play",
+  "Leer las señales del jefe tras largos tramos variados"
+ ],
+ "18156693": [
+  "Recognizing each new mode early at high speed",
+  "Identificar pronto cada modo a gran velocidad"
+ ],
+ "1299298": [
+  "Threading the ship through tight monster formations",
+  "Guiar la nave por pasos estrechos entre monstruos"
+ ],
+ "94610370": [
+  "Setting up the wave angle before each sharp turn",
+  "Preparar el ángulo del wave antes de giros cerrados"
+ ],
+ "82210980": [
+  "Switching between sustained flight and discrete UFO taps",
+  "Alternar vuelo sostenido y toques individuales de OVNI"
+ ],
+ "113631362": [
+  "Timing shared inputs for two different paths",
+  "Sincronizar pulsaciones compartidas entre dos rutas distintas"
+ ],
+ "76140704": [
+  "Keeping ship inputs calm around the dual sequences",
+  "Controlar los toques de nave alrededor de los duales"
+ ],
+ "15855959": [
+  "Combining precise ship control with wave consistency",
+  "Combinar control fino de la nave y constancia en wave"
+ ],
+ "67018065": [
+  "Maintaining quick bursts through repeated mode switches",
+  "Mantener ráfagas rápidas en cambios sucesivos de modo"
+ ],
+ "47620786": [
+  "Recognizing hazards during the faster boss sequences",
+  "Reconocer amenazas durante las secuencias rápidas del jefe"
+ ],
+ "92704715": [
+  "Remembering the order of changes under late-run pressure",
+  "Recordar el orden de los cambios bajo presión al final"
+ ],
+ "95477471": [
+  "Alternating careful flight and angled wave movements",
+  "Alternar vuelo preciso y movimientos diagonales de wave"
+ ],
+ "56568010": [
+  "Repeating fast spider teleports without double taps",
+  "Repetir teletransportes rápidos de araña sin pulsar dos veces"
+ ],
+ "4957691": [
+  "Setting up the demanding early ship and keeping the dual stable",
+  "Preparar la difícil nave inicial y estabilizar el dual"
+ ],
+ "7054561": [
+  "Getting through the first concentrated wave passages",
+  "Superar los primeros tramos intensos de wave"
+ ],
+ "27721246": [
+  "Anticipating the next movement as the pace rises",
+  "Anticipar el siguiente movimiento al subir el ritmo"
+ ],
+ "65496280": [
+  "Judging different exit heights on ship, wave and UFO",
+  "Medir alturas de salida en nave, wave y OVNI"
+ ],
+ "68372319": [
+  "Recovering the line between high-speed wave inputs",
+  "Recuperar la trayectoria entre pulsaciones veloces de wave"
+ ],
+ "124396116": [
+  "Learning the speed changes before attempting long runs",
+  "Aprender los cambios de velocidad antes de hacer tramos largos"
+ ],
+ "75078198": [
+  "Sustaining control after the hardest wave gaps",
+  "Mantener el control tras los pasos de wave más duros"
+ ],
+ "15122517": [
+  "Delaying tight cube jumps without losing rhythm",
+  "Retrasar saltos precisos de cubo sin perder el ritmo"
+ ],
+ "9145341": [
+  "Controlling UFO tap counts and narrow ship flight",
+  "Controlar el número de toques del OVNI y el vuelo estrecho"
+ ],
+ "65269826": [
+  "Entering the fast dual with both paths aligned",
+  "Entrar al dual rápido con las dos trayectorias alineadas"
+ ],
+ "13437081": [
+  "Delaying ball switches until the correct surface is clear",
+  "Esperar a que la superficie esté libre antes de cambiar con la bola"
+ ],
+ "15395840": [
+  "Swapping quickly between wave and controlled flight",
+  "Cambiar rápidamente de wave a vuelo controlado"
+ ],
+ "5155022": [
+  "Repeating slow, tight cube jumps at the start",
+  "Repetir los saltos lentos y precisos del cubo inicial"
+ ],
+ "67069282": [
+  "Reading the order of tightly spaced changes",
+  "Leer el orden de cambios muy seguidos"
+ ],
+ "78245383": [
+  "Remembering the cue for each precise cube jump",
+  "Recordar la señal de cada salto preciso de cubo"
+ ],
+ "75806677": [
+  "Keeping a memorized input pattern through rapid flow",
+  "Conservar el patrón aprendido en transiciones veloces"
+ ],
+ "33405303": [
+  "Stopping overcorrection in the narrower wave passages",
+  "Evitar sobrecorrecciones en los pasos estrechos de wave"
+ ],
+ "2241592": [
+  "Committing to precise ball switches at the bottlenecks",
+  "Ejecutar cambios precisos de bola en los puntos críticos"
+ ],
+ "8491232": [
+  "Linking the distinct creator sections and memory sequence",
+  "Unir los tramos de distintos creadores y la parte de memoria"
+ ],
+ "61137742": [
+  "Grouping the rapid inputs through the asymmetric dual",
+  "Agrupar pulsaciones rápidas durante el dual asimétrico"
+ ],
+ "61529436": [
+  "Keeping the last transitions consistent despite nerves",
+  "Repetir con precisión las transiciones finales bajo presión"
+ ],
+ "40299716": [
+  "Taking the correct line through quick wave changes",
+  "Mantener la trayectoria en cambios rápidos de wave"
+ ],
+ "68718751": [
+  "Adjusting from wave holds to spider taps",
+  "Pasar de mantener el wave a pulsar con la araña"
+ ],
+ "61366260": [
+  "Keeping flight height steady among varied obstacles",
+  "Mantener la altura de vuelo entre obstáculos variados"
+ ],
+ "9700312": [
+  "Controlling the tight mirrored wave patterns",
+  "Controlar los patrones estrechos de wave invertido"
+ ],
+ "73725400": [
+  "Waiting for slower timed inputs late in the run",
+  "Esperar las pulsaciones lentas en el tramo final"
+ ],
+ "134945677": [
+  "Setting an even flight line before the ship gaps",
+  "Estabilizar la línea de vuelo antes de los huecos de nave"
+ ],
+ "68051532": [
+  "Memorizing the unusual cube path in distinct groups",
+  "Memorizar el recorrido peculiar del cubo por grupos"
+ ],
+ "62809982": [
+  "Matching ship releases with the flow of the transitions",
+  "Sincronizar las sueltas de nave con las transiciones"
+ ],
+ "63915746": [
+  "Keeping both lanes stable through late dual pressure",
+  "Estabilizar los dos carriles bajo presión en el dual final"
+ ],
+ "61079355": [
+  "Learning the opening timings and the final stretch separately",
+  "Aprender por separado los timings iniciales y el tramo final"
+ ],
+ "76196489": [
+  "Recalling the unconventional route while placing precise clicks",
+  "Recordar la ruta poco convencional y colocar clics precisos"
+ ],
+ "93549959": [
+  "Entering the second-half dual after a very long sync sequence",
+  "Entrar al dual de la segunda mitad tras una larga secuencia sincronizada"
+ ],
+ "85933508": [
+  "Following the hidden route through the hazy effects",
+  "Seguir la ruta oculta entre los efectos difusos"
+ ],
+ "3979721": [
+  "Nailing the opening wave and the tight ship corridors",
+  "Dominar el wave inicial y los pasillos estrechos de nave"
+ ],
+ "102352215": [
+  "Switching from the asymmetric dual back to precise flight",
+  "Pasar del dual asimétrico al vuelo de precisión"
+ ],
+ "112412828": [
+  "Linking unfamiliar movements to reliable rhythm cues",
+  "Vincular movimientos poco familiares a referencias rítmicas"
+ ],
+ "88172786": [
+  "Holding steady flight through slow, deliberate timings",
+  "Volar con estabilidad durante los timings lentos y precisos"
+ ],
+ "30219145": [
+  "Bridging sections with very different input styles",
+  "Unir secciones con estilos de pulsación muy distintos"
+ ],
+ "20761188": [
+  "Repeating the most demanding central section",
+  "Repetir el exigente tramo central"
+ ],
+ "83801688": [
+  "Recalling the route without relying on immediate sightreading",
+  "Recordar el recorrido sin depender de la lectura inmediata"
+ ],
+ "119137644": [
+  "Learning where each icon lands in the dual",
+  "Aprender dónde aterriza cada icono en el dual"
+ ],
+ "65561437": [
+  "Changing input patterns without breaking the pace",
+  "Cambiar el patrón de clics sin perder el ritmo"
+ ],
+ "63433024": [
+  "Maintaining fast clicks across flowing wave transitions",
+  "Mantener clics rápidos en transiciones fluidas de wave"
+ ],
+ "18697406": [
+  "Coordinating the dual and the cube around 65%",
+  "Coordinar el dual y el cubo en torno al 65 %"
+ ],
+ "36449129": [
+  "Controlling precise inputs at concentrated difficulty spikes",
+  "Controlar pulsaciones precisas en los picos de dificultad"
+ ],
+ "108672705": [
+  "Managing the increase in speed near the end of a long run",
+  "Gestionar el aumento de velocidad al final del largo recorrido"
+ ],
+ "65633532": [
+  "Staying ahead of the faster transitions",
+  "Anticipar las transiciones más rápidas"
+ ],
+ "82148336": [
+  "Reading two paths through the flashing effects",
+  "Leer dos recorridos entre los destellos"
+ ],
+ "84829178": [
+  "Combining memory cues with tight dual timings",
+  "Combinar referencias de memoria y timings exigentes en dual"
+ ],
+ "84766628": [
+  "Switching from a long buildup to an intense wave",
+  "Pasar de una larga introducción a un wave intenso"
+ ],
+ "62551239": [
+  "Balancing precise clicks with ship and wave control",
+  "Equilibrar los clics precisos y el control de nave y wave"
+ ],
+ "54588072": [
+  "Finding the right line at the hardest wave entries",
+  "Encontrar el ángulo correcto en las entradas de wave más duras"
+ ],
+ "93752979": [
+  "Coordinating changes of mode in the dual",
+  "Coordinar los cambios de modo en el dual"
+ ],
+ "56460850": [
+  "Tracking teleport exits at the second drop and the mini-cube maze",
+  "Seguir las salidas de teletransporte del segundo drop y el laberinto de minicubo"
+ ],
+ "59899374": [
+  "Threading the narrow wave before a slow, exact ending",
+  "Superar el wave estrecho antes de un final lento y preciso"
+ ],
+ "10565740": [
+  "Controlling the ship through Michigun and Crack’s sections",
+  "Dominar la nave en las partes de Michigun y Crack"
+ ],
+ "68848817": [
+  "Preparing the immediate ship input and the wave chokepoints",
+  "Preparar el primer clic de nave y los puntos críticos de wave"
+ ],
+ "64148732": [
+  "Keeping fast yet precise timings inside the corridors",
+  "Mantener timings rápidos y precisos en los pasillos"
+ ],
+ "114763530": [
+  "Recalling the correct input sequence through visual distractions",
+  "Recordar la secuencia correcta entre distracciones visuales"
+ ],
+ "35448603": [
+  "Handling the black hole UFO and asymmetric dual",
+  "Controlar el OVNI del agujero negro y el dual asimétrico"
+ ],
+ "125387083": [
+  "Adjusting click rhythm around time warp changes",
+  "Ajustar el ritmo de clics a los cambios de tiempo"
+ ],
+ "26133601": [
+  "Entering the difficult dual wave near 70%",
+  "Entrar al difícil dual de wave cerca del 70 %"
+ ],
+ "58507437": [
+  "Sustaining speed while avoiding late extra clicks",
+  "Mantener la velocidad sin añadir clics al final"
+ ],
+ "125486820": [
+  "Following memorized flight cues through the red pulses",
+  "Seguir referencias de vuelo memorizadas entre destellos rojos"
+ ],
+ "108362538": [
+  "Setting up the difficult dual near 80%",
+  "Preparar el dual difícil cerca del 80 %"
+ ],
+ "127868119": [
+  "Reacting to the randomized boss patterns",
+  "Reaccionar a los patrones aleatorios del jefe"
+ ],
+ "34057654": [
+  "Holding the opening cube timings and learning the dual",
+  "Mantener los timings del cubo inicial y aprender el dual"
+ ],
+ "85393418": [
+  "Keeping the rapid central pattern even",
+  "Mantener uniforme el patrón rápido del tramo central"
+ ],
+ "27122654": [
+  "Linking many creators’ sections in one consistent run",
+  "Enlazar las secciones de muchos creadores en un intento estable"
+ ],
+ "38754426": [
+  "Recalling the hidden path during screen interference",
+  "Recordar el camino oculto durante las interferencias en pantalla"
+ ],
+ "37456092": [
+  "Adapting quickly to the pace of each creator’s part",
+  "Adaptarse rápidamente al ritmo de cada parte"
+ ],
+ "84960998": [
+  "Reading movement cues amid flashing pulses",
+  "Leer señales de movimiento entre destellos"
+ ],
+ "62817170": [
+  "Linking mixed modes with no pause for recovery",
+  "Unir modos variados sin pausas de recuperación"
+ ],
+ "83107375": [
+  "Retaining the route through extended memory sequences",
+  "Recordar la ruta en largas secuencias de memoria"
+ ],
+ "69871779": [
+  "Holding the wave line through the vortex patterns",
+  "Mantener la línea de wave entre patrones de vórtice"
+ ],
+ "59331091": [
+  "Staying consistent across the long run and jetpack-style cube",
+  "Mantener la constancia durante el largo recorrido y el cubo tipo jetpack"
+ ],
+ "97183213": [
+  "Isolating the first drop waves and the very last click",
+  "Aislar los waves del primer drop y el último clic"
+ ],
+ "64658786": [
+  "Repeating rapid click chains around the wave",
+  "Repetir cadenas de clics rápidos alrededor del wave"
+ ],
+ "111751101": [
+  "Memorizing fast inputs against the grayscale background",
+  "Memorizar clics rápidos sobre el fondo en escala de grises"
+ ],
+ "59209010": [
+  "Reading asymmetric duals at full speed",
+  "Leer duales asimétricos a máxima velocidad"
+ ],
+ "123730441": [
+  "Maintaining dense taps under strong flashes",
+  "Mantener las pulsaciones seguidas entre destellos intensos"
+ ],
+ "110791899": [
+  "Learning fast patterns despite jittering effects",
+  "Aprender patrones rápidos pese a los efectos de vibración"
+ ],
+ "42584142": [
+  "Rebuilding Bloodbath timings before the extended ending",
+  "Reaprender los timings de Bloodbath antes del final extendido"
+ ],
+ "57828784": [
+  "Controlling ship and wave exits at narrow margins",
+  "Controlar las salidas de nave y wave con márgenes mínimos"
+ ],
+ "90891227": [
+  "Decoding unusual movement before linking full sections",
+  "Descifrar movimientos inusuales antes de unir secciones completas"
+ ],
+ "88868682": [
+  "Following the asymmetric dual across the last third",
+  "Seguir el dual asimétrico durante el último tercio"
+ ],
+ "78745224": [
+  "Finding a reproducible line through the wave turns",
+  "Encontrar una trayectoria repetible en los giros de wave"
+ ],
+ "115313314": [
+  "Memorizing fast, flowing changes before full runs",
+  "Memorizar cambios rápidos y fluidos antes de intentos completos"
+ ],
+ "52374843": [
+  "Preserving precision at scattered late chokepoints",
+  "Conservar precisión en puntos críticos dispersos del final"
+ ],
+ "58673581": [
+  "Controlling short wave bursts under pressure",
+  "Controlar ráfagas cortas de wave bajo presión"
+ ],
+ "79771070": [
+  "Tracking wave gaps as lightning effects build",
+  "Seguir los huecos de wave al intensificarse los rayos"
+ ],
+ "76543324": [
+  "Linking fast transitions inspired by Windy Landscape",
+  "Enlazar transiciones rápidas inspiradas en Windy Landscape"
+ ],
+ "60978746": [
+  "Reading tight wave sections in low light",
+  "Leer secciones precisas de wave con poca luz"
+ ],
+ "59075347": [
+  "Stabilizing the ship before exceptionally tight timings",
+  "Estabilizar la nave antes de timings muy ajustados"
+ ],
+ "110500920": [
+  "Remembering each change of pace despite dense effects",
+  "Recordar cada cambio de ritmo pese a los efectos densos"
+ ],
+ "86084399": [
+  "Remembering the route while tracking the randomized keys",
+  "Recordar la ruta mientras se siguen las llaves aleatorias"
+ ],
+ "114990369": [
+  "Counting rapid inputs through the unusual dual",
+  "Contar pulsaciones rápidas durante el peculiar dual"
+ ],
+ "81139702": [
+  "Syncing the dark wave corridors at high speed",
+  "Sincronizar los pasillos oscuros de wave a gran velocidad"
+ ],
+ "131599104": [
+  "Recognizing timing cues in the bright electric effects",
+  "Reconocer referencias de tiempo entre efectos eléctricos intensos"
+ ],
+ "75206202": [
+  "Switching between the red-orb ship and the wave burst near 49%",
+  "Alternar la nave de orbes rojos y la ráfaga de wave cerca del 49 %"
+ ],
+ "76962930": [
+  "Practicing the short, concentrated wave drop in isolation",
+  "Practicar por separado el breve e intenso drop de wave"
+ ],
+ "27690100": [
+  "Surviving the sudden acceleration into repeated wave bursts",
+  "Superar la aceleración repentina hacia las ráfagas de wave"
+ ],
+ "86018142": [
+  "Linking complex high-speed patterns without losing the beat",
+  "Unir patrones complejos a gran velocidad sin perder el pulso"
+ ],
+ "73667628": [
+  "Controlling narrow wave gaps and sudden timing spikes",
+  "Controlar huecos estrechos de wave y picos súbitos de precisión"
+ ],
+ "89496627": [
+  "Repeating extremely precise ship and wave paths",
+  "Repetir recorridos de nave y wave de extrema precisión"
+ ],
+ "4125776": [
+  "Isolating the ship near 6% and the eight notorious jumps",
+  "Aislar la nave cerca del 6 % y los ocho saltos más conocidos"
+ ],
+ "116174063": [
+  "Keeping cube timings steady for over seven minutes",
+  "Mantener timings de cubo durante más de siete minutos"
+ ],
+ "110816181": [
+  "Tracking five visual details that affect the randomized ending",
+  "Seguir cinco detalles visuales que determinan el final aleatorio"
+ ],
+ "86407629": [
+  "Reproducing the wave line through multiple long drops",
+  "Repetir la línea de wave durante varios drops largos"
+ ],
+ "119550490": [
+  "Controlling ship and wave in the tight crystal passages",
+  "Controlar nave y wave en los estrechos pasos de cristal"
+ ],
+ "119544028": [
+  "Recovering between the abrupt ship and wave chokepoints",
+  "Recuperar el control entre pasos críticos de nave y wave"
+ ],
+ "127323087": [
+  "Remembering the high-speed route through changing visual cues",
+  "Recordar la ruta rápida entre referencias visuales cambiantes"
+ ],
+ "148598469": [
+  "Preserving the entry angle for the ship at 19%",
+  "Conservar el ángulo de entrada de la nave al 19 %"
+ ],
+ "149992717": [
+  "Sustaining sharp wave turns and high click density through a long run",
+  "Sostener giros cerrados de wave y clics rápidos durante un intento largo"
+ ]
+}

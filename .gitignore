@@ -1,0 +1,8 @@
+node_modules/
+dist/
+test-results/
+report2/
+playwright-report/
+__pycache__/
+*.staged.json
+.DS_Store

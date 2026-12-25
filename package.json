@@ -1,0 +1,31 @@
+{
+  "name": "the-ultimate-list",
+  "version": "1.0.0",
+  "description": "A bilingual progression tracker for 200 rated Geometry Dash demons.",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite",
+    "build": "node scripts/verify.mjs && vite build",
+    "preview": "vite preview",
+    "refresh": "python3 scripts/refresh.py"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/exo-2": "^5.3.1",
+    "@tanstack/react-virtual": "^3.15.4",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  },
+  "private": true
+}
